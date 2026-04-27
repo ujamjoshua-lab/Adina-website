@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adina Gallery · People & Meals</title>
+    <link rel="icon" href="./Image/logo.jpeg" type="image/jpeg">
+    <meta name="description" content="Step into Adina's visual story – portraits of our team and artistry of our dishes.">
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Jost:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Reservation.css">
+    <script src="Reservation.js" defer></script>
+</head>
+<body>
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <a href="home.html" class="logo-link">
+                    <div class="logo">
+                        <img src="./Image/WhatsApp Image 2026-01-20 at 18.35.47.jpeg" alt="Adina Logo" class="logo-img">
+                    </div>
+                </a>
+
+                <nav>
+                    <ul class="nav-menu">
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="About.html">About</a></li>
+                        <li><a href="Breakfast.html">Menu</a></li>
+                        <li><a href="adina-team.html">Adina Team</a></li>
+                        <li><a href="Reservation.html" class="active">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <a href="https://api.whatsapp.com/send/?phone=2349036172254&text&type=phone_number&app_absent=0&utm_source=ig" class="reservation-btn">Place Your Order</a>
+
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="overlay" id="overlay"></div>
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <a href="#" class="logo">ADINA<span>UYO</span></a>
+            <button class="close-menu" id="closeMenu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <ul class="mobile-nav">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="Breakfast.html">Menu</a></li>
+            <li><a href="adina-team.html">Adina Team</a></li>
+            <li><a href="Reservation.html" class="active">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        
+        <a href="https://api.whatsapp.com/send/?phone=2349036172254&text&type=phone_number&app_absent=0&utm_source=ig" class="reservation-btn" style="text-align: center; display: block;">Place Your Order</a>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="overlay" id="overlay"></div>
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <a href="#" class="logo">ADINA<span>UYO</span></a>
+            <button class="close-menu" id="closeMenu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <ul class="mobile-nav">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="Breakfast.html">Menu</a></li>
+            <li><a href="adina-team.html">Adina Team</a></li>
+            <li><a href="Reservation.html" class="active">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        
+        <a href="https://api.whatsapp.com/send/?phone=2349036172254&text&type=phone_number&app_absent=0&utm_source=ig" class="reservation-btn" style="text-align: center; display: block;">Place Your Order</a>
+    </div>
+    
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                    <div class="star-divider">
+                    <i class="fas fa-star"></i> 
+                    <i class="fas fa-star"></i> 
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+
+                <h1 class="hero-title serif-font">Adina Gallery</h1>
+                
+                <p class="hero-subtitle">Portraits of our people, poetry on plates a curated glimpse into Adina's soul.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="section-heading">
+                <h2>Adina Gallery</h2>
+                
+                <h1>Click to enlarge</h1>
+                
+                <p>Discover the essence of Adina through our captivating gallery. Each image is a window into our world of exquisite cuisine and dedicated service. From the sizzle of fresh ingredients to the smiles of our team, experience the passion that makes every visit to Adina unforgettable.</p>
+            </div>
+
+    <!-- Gallery Grid (will be populated by JS) -->
+            <div class="gallery-grid" id="galleryGrid"></div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" id="lightboxClose">&times;</span>
+        <span class="lightbox-nav lightbox-prev" id="lightboxPrev"><i class="fas fa-chevron-left"></i></span>
+        <span class="lightbox-nav lightbox-next" id="lightboxNext"><i class="fas fa-chevron-right"></i></span>
+        <span class="lightbox-counter" id="lightboxCounter"></span>
+        <div class="lightbox-content">
+            <div id="lightboxMediaContainer"></div>
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+        </div>
+    </div>
+
+    <!-- Contact Cards (from template) -->
+    <section class="contact-info-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-card-content">
+                        <h4><i class="fas fa-map-marker-alt"></i> Address</h4>
+                        <p>55 General Edet Akpan Ave, Uyo, Akwa Ibom State.</p>
+                        <p>Phone: <a href="tel:+2349036172254">(+234) 903 617 2254</a></p>
+                        <a href="https://www.google.com/maps/place/Adina+periperi/@5.0057538,7.9412837,17z/data=!4m14!1m7!3m6!1s0x105d576eaf5dc6ad:0xd416240005821b1b!2sAdina+periperi!8m2!3d5.0057485!4d7.9461546!16s%2Fg%2F11m5f5lxnp!3m5!1s0x105d576eaf5dc6ad:0xd416240005821b1b!8m2!3d5.0057485!4d7.9461546!16s%2Fg%2F11m5f5lxnp?entry=ttu&g_ep=EgoyMDI2MDMxMS4wIKXMDSoASAFQAw%3D%3D" class="btn-text" target="_blank">Get Directions <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-card-content">
+                        <h4><i class="fas fa-clock"></i> Opening Hours</h4>
+                        <p>Monday – Saturday<br>9 am to 10 pm</p>
+                        <p>Sunday<br>12 pm to 10 pm</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+      <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Address</h4>
+                    <p>55 General Edet Akpan Ave, Uyo, Akwa Ibom State.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Call</h4>
+                    <a href="tel:+2349036172254">(+234) 903 617 2254</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Email</h4>
+                    <a href="mailto:adinanigeria@gmail.com">adinanigeria@gmail.com</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Order</h4>
+                    <a href="https://api.whatsapp.com/send/?phone=2349036172254&text&type=phone_number&app_absent=0&utm_source=ig" class="reservation-btn" style="padding: 10px 20px; margin-top: 10px; color: var(--light-text);">Place Your Order</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Follow</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/61573233752718/mentions/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.tiktok.com/@adinaperiperi/video/7521077808513158406" target="_blank"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.instagram.com/reel/DIbgmP5oWWJ/" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://api.whatsapp.com/send/?phone=2349036172254&text&type=phone_number&app_absent=0&utm_source=ig" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <span class="footer-left">Designed by Zic Umana</span>
+                <span class="footer-center">&copy; 2026 Adina Restaurant & Lounge. All rights reserved.</span>
+                <span class="footer-right">Supervised by Mr. Amstrong Hamelech</span>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

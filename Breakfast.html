@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adina Classics</title>
+    <link rel="icon" href="./Image/logo.jpeg" type="image/jpeg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Breakfast.css">
+    <script src="Breakfast.js" defer></script>
+</head>
+<body>
+   <!-- Main Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <a href="home.html" class="logo-link">
+                    <div class="logo">
+                        <img src="./Image/WhatsApp Image 2026-01-20 at 18.35.47.jpeg" alt="Adina Logo" class="logo-img">
+                    </div>
+                </a>
+
+                <nav>
+                    <ul class="nav-menu">
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="About.html">About</a></li>
+                        <li><a href="Breakfast.html" class="active">Menu</a></li>
+                        <li><a href="adina-team.html">Adina Team</a></li>
+                        <li><a href="Reservation.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <a href="https://api.whatsapp.com/send/?phone=2349036172254&text&type=phone_number&app_absent=0&utm_source=ig" class="reservation-btn">Place Your Order</a>
+
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="overlay" id="overlay"></div>
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <a href="#" class="logo">ADINA<span>UYO</span></a>
+            <button class="close-menu" id="closeMenu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <ul class="mobile-nav">
+            <li><a href="home.html" class="active">Home</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="Breakfast.html">Menu</a></li>
+            <li><a href="adina-team.html">Adina Team</a></li>
+            <li><a href="Reservation.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        
+        <a href="https://api.whatsapp.com/send/?phone=2349036172254&text&type=phone_number&app_absent=0&utm_source=ig" class="reservation-btn" style="text-align: center; display: block;">Place Your Order</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <div class="divider-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                
+                <h1 class="hero-title serif-font">Adina Classics</h1>
+                
+                <p class="hero-subtitle">From hearty rice bowls to savory pasta, our Adina Classics are made to satisfy cravings with bold flavors and fresh ingredients.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Navigation -->
+   <section class="menu-categories">
+        <div class="container">
+            <div class="categories-grid">
+                <div class="category-card"><a href="Breakfast.html"><img src="./Image/adina classic.png" alt="Breakfast"><h3>Adina Classics</h3></a></div>
+                <div class="category-card"><a href="combo.html"><img src="./Image/adina combo.png" alt="Combo Deals"><h3>Combo Deals</h3></a></div>
+                <div class="category-card"><a href="pizza.html"><img src="./Image/adina pizza.png" alt="Pizza"><h3>Adina Pizza</h3></a></div>
+                <div class="category-card"><a href="pastry.html"><img src="./Image/adina pastry.png" alt="Pastries"><h3>Pastries</h3></a></div>
+                <div class="category-card"><a href="special.html"><img src="./Image/adina shawarma.png" alt="special"><h3>Adina Specials</h3></a></div>
+                <div class="category-card"><a href="side.html"><img src="./Image/adina side.png" alt="Side"><h3>Sides</h3></a></div>
+                <div class="category-card"><a href="grill.html"><img src="./Image/adina grill.png" alt="Snacks"><h3>Adina Grills</h3></a></div>
+                <div class="category-card"><a href="drink.html"><img src="./Image/adina drink.png" alt="Drinks"><h3>Drinks</h3></a></div>
+                <div class="category-card"><a href="dessert.html"><img src="./Image/adina dessert.png" alt="Desserts"><h3>Desserts</h3></a></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Breakfast Menu -->
+    <section class="menu-section">
+        <div class="container">
+            <h2 class="section-title serif-font">Adina classics</h2>
+            <p class="section-intro">Discover our signature classics: generous portions, rich spices, and comforting favorites that go great with friends, family, or a solo feast.</p>
+            <div class="menu-columns" style="margin-top: 80px;">
+                <!-- Breakfast Options Column -->
+                <div class="menu-column">
+                    
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-title">ASUN RICE</h4>
+                                <span class="item-price">₦4,500</span>
+                            </div>
+                        </div>
+                        
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-title">SPICY JOLLOF RICE</h4>
+                                <span class="item-price">₦3,500</span>
+                            </div>
+                        </div>
+                        
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-title">SPECIAL FRIED RICE</h4>
+                                <span class="item-price">₦5,000</span>
+                            </div>
+                        </div>
+                        
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-title">STIR-FRY BEEF SPAGHETTI</h4>
+                                <span class="item-price">₦3,500</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Banner -->
+   <section class="reservation-banner">
+        <div class="container">
+            <h3>Make a Reservation</h3>
+            <p>For banquet inquiries, please call our direct banquet line at (+234)9036172254. You may also email us at <a href="mailto:adinanigeria@gmail.com">adinanigeria@gmail.com</a>.</p>
+            <a href="https://api.whatsapp.com/send/?phone=2349036172254&text&type=phone_number&app_absent=0&utm_source=ig" class="reservation-btn">Place Your Order</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+      <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Address</h4>
+                    <p>55 General Edet Akpan Ave, Uyo, Akwa Ibom State.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Call</h4>
+                    <a href="tel:+2349036172254">(+234) 903 617 2254</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Email</h4>
+                    <a href="mailto:adinanigeria@gmail.com">adinanigeria@gmail.com</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Order</h4>
+                    <a href="https://api.whatsapp.com/send/?phone=2349036172254&text&type=phone_number&app_absent=0&utm_source=ig" class="reservation-btn" style="padding: 10px 20px; margin-top: 10px; color: var(--light-text);">Place Your Order</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Follow</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/61573233752718/mentions/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.tiktok.com/@adinaperiperi/video/7521077808513158406" target="_blank"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.instagram.com/reel/DIbgmP5oWWJ/" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://api.whatsapp.com/send/?phone=2349036172254&text&type=phone_number&app_absent=0&utm_source=ig" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <span class="footer-left">Designed by Zic Umana</span>
+                <span class="footer-center">&copy; 2026 Adina Restaurant & Lounge. All rights reserved.</span>
+                <span class="footer-right">Supervised by Mr. Amstrong Hamelech</span>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

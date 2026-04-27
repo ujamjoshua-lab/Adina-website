@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adina - Fine Dining Restaurant</title>
+    <link rel="icon" href="./Image/logo.jpeg" type="image/jpeg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="home.css">
+    <script src="home.js" defer></script>
+</head>
+<body>
+   <!-- Main Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <a href="home.html" class="logo-link">
+                    <div class="logo">
+                        <img src="./Image/WhatsApp Image 2026-01-20 at 18.35.47.jpeg" alt="Adina Logo" class="logo-img" style="border-radius: 50%;">
+                    </div>
+                </a>
+
+                <nav>
+                    <ul class="nav-menu">
+                        <li><a href="home.html" class="active">Home</a></li>
+                        <li><a href="About.html">About</a></li>
+                        <li><a href="Breakfast.html">Menu</a></li>
+                        <li><a href="adina-team.html">Adina Team</a></li>
+                        <li><a href="Reservation.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <a href="https://api.whatsapp.com/send/?phone=2349036172254&text&type=phone_number&app_absent=0&utm_source=ig" class="reservation-btn">Place Your Order</a>
+
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="overlay" id="overlay"></div>
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <a href="#" class="logo">ADINA<span>UYO</span></a>
+            <button class="close-menu" id="closeMenu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <ul class="mobile-nav">
+            <li><a href="home.html" class="active">Home</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="Breakfast.html">Menu</a></li>
+            <li><a href="adina-team.html">Adina Team</a></li>
+            <li><a href="Reservation.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        
+        <a href="https://api.whatsapp.com/send/?phone=2349036172254&text&type=phone_number&app_absent=0&utm_source=ig" class="reservation-btn" style="text-align: center; display: block;">Place Your Order</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <video autoplay muted loop class="hero-video">
+            <source src="./Image/Video by adinaperiperi.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            </div>
+            <h1>Savour The Flavour</h1>
+            <p>Experience a symphony of flavors where passion meets perfection. Our chefs craft each dish with meticulous attention to detail, ensuring every bite is a celebration of taste and texture.</p>
+            <a href="Breakfast.html" class="reservation-btn2">Discover Menus</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about2">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="section-subtitle" style="color: black; font-weight: bold;">Experience The Redefining Dining Experience</span>
+                    <h3>A Journey to Taste</h3>
+                    <p>At Adina, we don't just serve meals; we curate moments on a canvas of red and white.</p>
+
+                    <p>Here, red isn't just a color it is the pulse of the kitchen. It’s the fiery crescendo of a slow roasted tomato, the warmth of a bold reduction, and the thread of energy that connects every dish to the heart. It represents the audacity to experiment, the late nights spent chasing a flavor, and the joy of a table in full laughter.</p>
+                    
+                    <p>White is our breath. It is the calm counterpoint to the chaos the pristine porcelain of a fresh plate, the purity of a hand-harvested sea salt flake, and the quiet integrity of an ingredient allowed to speak for itself. It is the space between the notes that makes the music possible.</p>
+                    
+                    <p>Since 2023, we have been storytelling through these two tones. Our chefs are modern day nomads, wandering from the spice markets of Kano to the coastal kitchens of Warri. They return not with recipes, but with feelings the mist of a waterfall, the crackle of a fire translated into textures and temperatures.</p>
+                    
+                    <p>At Adina, you don't just eat a dish; you read it. A swipe of vibrant sauce isn't just garnish; it’s the signature of the artist. A sprinkle of snow-white cheese isn't just topping; it’s the final brushstroke.</p>
+
+                    <p>Come, sit with us. Let us paint you a story.</p>
+                    <a href="https://api.whatsapp.com/send/?phone=2349036172254&text&type=phone_number&app_absent=0&utm_source=ig" class="reservation-btn1">Place Your Order</a>
+                </div>
+                <div class="about-image">
+                    <img src="./Image/home.avif" alt="Restaurant interior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu">
+        <div class="container">
+            <div class="section-title">
+                <span class="section-subtitle">Discover our cuisine</span>
+                <h2>Our Menu</h2>
+                <p style="color: white;">Explore our diverse menu featuring Adina classics, Adina Extra Value Combos, and exquisite Drinks and beverages</p>
+            </div>
+            
+            <div class="menu-categories">
+                <div class="menu-category">
+                    <i class="fas fa-utensils"></i>
+                    <h4>Adina Meals</h4>
+                    <p>Savor the rich and robust flavors of Adina classics, including the iconic Spicy Jollof Rice, comforting Stir-Fry Beef Spaghetti, Special Fried Rice etc.</p>
+                </div>
+                <div class="menu-category">
+                    <i class="fas fa-pizza-slice"></i>
+                    <h4>Adina Delights</h4>
+                    <p>Embark on a culinary adventure with our Special menu featuring tantalizing delights like Peri-Peri Chicken Special Pizza and irresistible pastas.</p>
+                </div>
+                <div class="menu-category">
+                    <i class="fas fa-cocktail"></i>
+                    <h4>Desserts & Drinks</h4>
+                    <p>Complete your meal with our tempting desserts and a selection of Drinks.</p>
+                </div>
+            </div>
+            
+            <div class="categories-grid">
+                <div class="category-card"><a href="Breakfast.html"><img src="./Image/adina classic.png" alt="Breakfast"><h3>Adina Classics</h3></a></div>
+                <div class="category-card"><a href="combo.html"><img src="./Image/adina combo.png" alt="Combo Deals"><h3>Combo Deals</h3></a></div>
+                <div class="category-card"><a href="pizza.html"><img src="./Image/adina pizza.png" alt="Pizza"><h3>Adina Pizza</h3></a></div>
+                <div class="category-card"><a href="pastry.html"><img src="./Image/adina pastry.png" alt="Pastries"><h3>Pastries</h3></a></div>
+                <div class="category-card"><a href="special.html"><img src="./Image/adina shawarma.png" alt="Special"><h3>Adina Specials</h3></a></div>
+                <div class="category-card"><a href="side.html"><img src="./Image/adina side.png" alt="Sides"><h3>Sides</h3></a></div>
+                <div class="category-card"><a href="grill.html"><img src="./Image/adina grill.png" alt="grill"><h3>Adina Grills</h3></a></div>
+                <div class="category-card"><a href="drink.html"><img src="./Image/adina drink.png" alt="Drinks"><h3>Drinks</h3></a></div>
+                <div class="category-card"><a href="dessert.html"><img src="./Image/adina dessert.png" alt="Desserts"><h3>Desserts</h3></a></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEAM GRID  -->
+    <section class="section-padding" style="padding-top: 0;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Team</h2>
+                <p>At Adina, our team is our greatest asset. Each member brings expertise, passion, and dedication to create unforgettable dining experiences. From our award-winning chefs to our attentive service staff, every individual plays a vital role in making Adina a beloved destination for fine dining.</p>
+            </div>
+            <div class="team-grid">
+                <!-- Member 1 -->
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="Image/black Amara.webp" alt="Chef Amara">
+                    </div>
+                    <div class="member-info">
+                        <h3>Amara Okonkwo</h3>
+                        <div class="member-role">Executive Chef</div>
+                        <p class="member-desc">With 15 years of culinary artistry, Amara blends local ingredients with global techniques, crafting Adina's signature dishes like Spicy Jollof Rice and Peri-Peri specials. She leads the kitchen with passion and precision.</p>
+                        <div class="member-social">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Member 2 -->
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="Image/black manager.webp" alt="Daniel Ekanem">
+                    </div>
+                    <div class="member-info">
+                        <h3>Daniel Ekanem</h3>
+                        <div class="member-role">Restaurant Manager</div>
+                        <p class="member-desc">Daniel ensures every guest feels like family, overseeing Adina's daily operations, menu planning, and staff coordination to deliver seamless dining experiences.</p>
+                        <div class="member-social">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Member 3 -->
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="Image/black acc.avif" alt="Sofia Adebayo">
+                    </div>
+                    <div class="member-info">
+                        <h3>Sofia Adebayo</h3>
+                        <div class="member-role">Accountant</div>
+                        <p class="member-desc">Sofia manages Adina's finances with precision, overseeing budgets, expenses, and financial planning to ensure our operations run smoothly and our guests enjoy exceptional value in every meal.</p>
+                        <div class="member-social">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-pinterest"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Values</h2>
+                <p>The principles that guide everything we do, from the kitchen to your table.</p>
+            </div>
+            
+            <div class="values-grid">
+                <div class="value-item">
+                    <div class="value-number">01</div>
+                    <h3>Quality</h3>
+                    <p>We never compromise on the quality of our ingredients or the craftsmanship of our dishes.</p>
+                </div>
+                
+                <div class="value-item">
+                    <div class="value-number">02</div>
+                    <h3>Sustainability</h3>
+                    <p>We're committed to sustainable practices that respect our environment and support local producers.</p>
+                </div>
+                
+                <div class="value-item">
+                    <div class="value-number">03</div>
+                    <h3>Innovation</h3>
+                    <p>We constantly explore new techniques and flavors while honoring culinary traditions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <span class="section-subtitle">What our guests say</span>
+                <h2>Testimonials</h2>
+            </div>
+            
+            <div class="testimonials-slider">
+                <div class="testimonial" id="testimonial1">
+                    <div class="testimonial-content">
+                        "Celebrating my birthday at Adina was an exceptional experience. The diverse and exquisite menu delighted every guest, catering to all tastes with culinary brilliance. Most importantly, the staff provided genuinely warm, attentive, and personalized service that made the entire event feel seamless and extraordinarily special. I cannot recommend them highly enough for a memorable celebration.."
+                    </div>
+                    <div class="testimonial-author">Feyisayo</div>
+                    <div class="testimonial-work">Banker</div>
+                </div>
+                
+                <div class="testimonial" id="testimonial2">
+                    <div class="testimonial-content">
+                        "Adina offers an exceptional fine dining experience that excels in culinary artistry, ambiance, and service. The restaurant creates a sophisticated yet welcoming atmosphere, perfect for both special occasions and immersive gastronomic exploration. The menu is carefully curated, featuring inventive dishes that blend global techniques with premium ingredients."
+                    </div>
+                    <div class="testimonial-author">Daniel Effiong</div>
+                    <div class="testimonial-work">Food Critic</div>
+                </div>
+                
+                <div class="testimonial" id="testimonial3">
+                    <div class="testimonial-content">
+                        "I'm delighted with my experience at Adina. Their services are impeccable, and the atmosphere made me feel right at home. It has become my go-to place for a delightful meal."
+                    </div>
+                    <div class="testimonial-author">Clifford Dee</div>
+                    <div class="testimonial-work">Blogger</div>
+                </div>
+            </div>
+            
+            <div class="slider-dots">
+                <div class="dot" data-slide="0"></div>
+                <div class="dot" data-slide="1"></div>
+                <div class="dot" data-slide="2"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Section -->
+    <section class="Socials">
+        <div class="container">
+            <div class="section-title">
+                <span class="section-subtitle">Get a taste of Adina beyond the plate</span>
+                <h2>Socials</h2>
+            </div>
+            
+            <div class="instagram-grid">
+                <a href="https://www.instagram.com/reel/DIbgmP5oWWJ/" target="_blank">
+                    <div class="instagram-post">
+                        <img src="./Image/social 1.jpeg" alt="Food 1">
+                        <div class="instagram-overlay">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                    </div>
+                </a>
+                <a href="https://www.facebook.com/61573233752718/mentions/" target="_blank">
+                    <div class="instagram-post">
+                        <img src="./Image/social 2.avif" alt="Food 2">
+                        <div class="instagram-overlay">
+                            <i class="fab fa-facebook-f"></i>
+                        </div>
+                    </div>
+                </a>
+                <a href="https://www.tiktok.com/@adinaperiperi/video/7521077808513158406" target="_blank">
+                    <div class="instagram-post">
+                        <img src="./Image/social 3.avif" alt="Food 3">
+                        <div class="instagram-overlay">
+                            <i class="fab fa-tiktok"></i>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="section-heading">
+                <h2>Adina Gallery</h2>
+                
+                <p>Discover the essence of Adina through our captivating gallery.</p>
+            </div>
+
+    <!-- Gallery Grid (will be populated by JS) -->
+            <div class="gallery-grid" id="galleryGrid"></div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="gallery-grid" id="galleryGrid"></div>
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" id="lightboxClose">&times;</span>
+        <span class="lightbox-nav lightbox-prev" id="lightboxPrev"><i class="fas fa-chevron-left"></i></span>
+        <span class="lightbox-nav lightbox-next" id="lightboxNext"><i class="fas fa-chevron-right"></i></span>
+        <span class="lightbox-counter" id="lightboxCounter"></span>
+        <div class="lightbox-content">
+            <div id="lightboxMediaContainer"></div>
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+        </div>
+    </div>
+
+    <!-- Contact Cards (from template) -->
+    <section class="contact-info-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-card-content">
+                        <h4><i class="fas fa-map-marker-alt"></i> Address</h4>
+                        <p>55 General Edet Akpan Ave, Uyo, Akwa Ibom State.</p>
+                        <p>Phone: <a href="tel:+2349036172254">(+234) 903 617 2254</a></p>
+                        <a href="https://www.google.com/maps/place/Adina+periperi/@5.0057538,7.9412837,17z/data=!4m14!1m7!3m6!1s0x105d576eaf5dc6ad:0xd416240005821b1b!2sAdina+periperi!8m2!3d5.0057485!4d7.9461546!16s%2Fg%2F11m5f5lxnp!3m5!1s0x105d576eaf5dc6ad:0xd416240005821b1b!8m2!3d5.0057485!4d7.9461546!16s%2Fg%2F11m5f5lxnp?entry=ttu&g_ep=EgoyMDI2MDMxMS4wIKXMDSoASAFQAw%3D%3D" class="btn-text" target="_blank">Get Directions <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-card-content">
+                        <h4><i class="fas fa-clock"></i> Opening Hours</h4>
+                        <p>Monday – Saturday<br>9 am to 10 pm</p>
+                        <p>Sunday<br>12 pm to 10 pm</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Address</h4>
+                    <p>55 General Edet Akpan Ave, Uyo, Akwa Ibom State.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Call</h4>
+                    <a href="tel:+2349036172254">(+234) 903 617 2254</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Email</h4>
+                    <a href="mailto:adinanigeria@gmail.com">adinanigeria@gmail.com</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Order</h4>
+                    <a href="https://api.whatsapp.com/send/?phone=2349036172254&text&type=phone_number&app_absent=0&utm_source=ig" class="reservation-btn" style="padding: 10px 20px; margin-top: 10px; color: var(--light-text);">Place Your Order</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Follow</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/61573233752718/mentions/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.tiktok.com/@adinaperiperi/video/7521077808513158406" target="_blank"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.instagram.com/reel/DIbgmP5oWWJ/" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://api.whatsapp.com/send/?phone=2349036172254&text&type=phone_number&app_absent=0&utm_source=ig" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <span class="footer-left">Designed by Zic Umana</span>
+                <span class="footer-center">&copy; 2026 Adina Restaurant & Lounge. All rights reserved.</span>
+                <span class="footer-right">Supervised by Mr. Amstrong Hamelech</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
